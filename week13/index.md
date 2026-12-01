@@ -2,14 +2,15 @@
 ### Topics
 - Share Out: Data Visualization
 - Topics:
-  - Machine learning systems
   - Teachable Machine
 - [Final Project: Round Table Discussion](../finalproject.html)
 
 ### Notes
-- [IDM: Teachable Machine](https://idmnyu.github.io/p5-fundamentals/ai/teachable-machine/)
+- [Teachable Machine](https://docs.google.com/document/d/1OoSI7nXjFsthHWuzkSF9zFCKqSe1T9Nf-M98mj0ma9k/edit?tab=t.0#heading=h.f89j1xdybuan)
 - [Teachable Machine](https://teachablemachine.withgoogle.com/)
-- [ml5.js Teachable Machine Reference](https://docs.ml5js.org/#/reference/image-classifier-tm)
+- [ml5.js Image + Teachable Machine Reference](https://docs.ml5js.org/#/reference/image-classifier-tm)
+- [IDM: Teachable Machine](https://idmnyu.github.io/p5-fundamentals/ai/teachable-machine/)
+- Review this week's assignment for additional tutorials and inspirations.
 
 --- 
 
@@ -43,17 +44,4 @@ Length: 7-10 sentences
 - Work on this week's assignment: Working with Models.
 - Work on this week's reading/writing/exploration: AI Artists.
 - Continue working on your Final Project. 
-- Post your Research and Sketching. Prepare for the related in-class discussion.
-
-
-<!-- #### Supplemental Materials (Optional):  
-- [Excavating AI](https://excavating.ai) By Kate Crawford and Trevor Paglen -->
-
-<!-- ### Reading:  
-  - Ted Chiang, "[ChatGPT Is a Blurry JPEG of the Web](https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web)" (The New Yorker, Feb 2023) 
-  - Allison Parrish, "[Language models can only write poetry](https://posts.decontextualize.com/language-models-poetry/)" -->
-
-
-<!-- ### Tools/Related Resource
-- [Piskel App](https://www.piskelapp.com/){:target="_blank"}
-    - Tool for drawing pixel art/sprites. Files can be exported as a sprite sheet. -->
+- Post your Research and Sketching to your website. Prepare for the related in-class discussion.

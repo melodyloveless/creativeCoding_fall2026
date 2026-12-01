@@ -4,7 +4,7 @@ Using [Teachable Machine](https://teachablemachine.withgoogle.com), train your o
 
 If using images, you can use large datasets that you have scraped or collected (ex. playing cards, nature photography, images of your cat). If using voices for sound, collect as many different people saying the word or phrase as you possibly can. Same with body pose, don't rely just on your body, use many different people.
 
-Incorporate the classifier into a sketch. The application is fairly open eneded - you could build a card game, an interactive dance partner, a cute dog alert machine. 
+Incorporate the classifier into a sketch. The application is fairly open eneded - you could build a card game, an interactive dance partner, a cute dog alert machine, etc.
 
 Take a look at some other projects people have built with this tool for inspiration: 
 - [Teachable Snake](https://experiments.withgoogle.com/teachable-snake)
@@ -16,3 +16,5 @@ Take a look at some other projects people have built with this tool for inspirat
 - [banannameter](https://medium.com/@warronbebster/teachable-machine-tutorial-bananameter-4bfffa765866)
 
 **In your description:** make sure to discuss your process (how did you train your classifier?), inspirations, and how to interact with your program.
+
+*Idea:* This could be the a starting point and inspiration for your final project.

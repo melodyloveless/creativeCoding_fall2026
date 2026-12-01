@@ -29,5 +29,5 @@ Write up a brief description of what you want to do in your github repository. N
 In either case, you should be providing the following 1) the assignment you are revisiting, 2) how you plan to change or otherwise respond to the work you previously did, 3) what work you have done so far, and 4) identify what else you need to do to accomplish this and where you expect to face challenges or need to learn in order to realize the work. Include your sketches, links to references (your work and others), and anything else that would be useful in helping a reader understand what you want to do, what you have done so far, and how you plan to accomplish it. We will discuss and share this work in class.
 
 #### Final Deliverable
-*Due (W) 12/16*
+*Due (W) 12/16*<br />
 You will show/demo your work live in class for an informal crit session. You will get up in front of the classroom, show your work and talk about what you have made, talk about your progress over the last week, where you ran into issues, and describe what else you might want to do with the work in the future.
