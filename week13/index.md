@@ -1,6 +1,6 @@
 ## Week 13
 ### Topics
-- Share Out: Data Visualization
+- [Share Out: Data Visualization](https://docs.google.com/spreadsheets/d/1Z74kFQ6x7ZAKwKiTyTKQ0niMHZcg4phJzLexM5Ep8MU/edit?usp=sharing)
 - Topics:
   - Teachable Machine
 - [Final Project: Round Table Discussion](../finalproject.html)
