@@ -10,6 +10,7 @@
 - [Teachable Machine](https://teachablemachine.withgoogle.com/)
 - [ml5.js Image + Teachable Machine Reference](https://docs.ml5js.org/#/reference/image-classifier-tm)
 - [IDM: Teachable Machine](https://idmnyu.github.io/p5-fundamentals/ai/teachable-machine/)
+- [Scott from IDM: Example Code](https://github.com/shfitz/code-for-dm-gy-6063/tree/main/Week12)
 - Review this week's assignment for additional tutorials and inspirations.
 
 --- 
