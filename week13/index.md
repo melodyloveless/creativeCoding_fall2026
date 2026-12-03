@@ -4,6 +4,7 @@
 - Topics:
   - Teachable Machine
 - [Final Project: Round Table Discussion](../finalproject.html)
+  - [Sheet for discussion](https://docs.google.com/spreadsheets/d/1m14_fGNAKBwHS9OPt4bayLRYd7S7AcI2oIUfM933PZA/edit?usp=sharing)
 
 ### Notes
 - [Teachable Machine](https://docs.google.com/document/d/1OoSI7nXjFsthHWuzkSF9zFCKqSe1T9Nf-M98mj0ma9k/edit?tab=t.0#heading=h.f89j1xdybuan)
