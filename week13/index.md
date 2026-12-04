@@ -8,7 +8,7 @@
 
 ### Notes
 - [Teachable Machine](https://docs.google.com/document/d/1OoSI7nXjFsthHWuzkSF9zFCKqSe1T9Nf-M98mj0ma9k/edit?tab=t.0#heading=h.f89j1xdybuan)
-- [Teachable Machine](https://teachablemachine.withgoogle.com/)
+- [Teachable Machine - Official Website](https://teachablemachine.withgoogle.com/)
 - [ml5.js Image + Teachable Machine Reference](https://docs.ml5js.org/#/reference/image-classifier-tm)
 - [IDM: Teachable Machine](https://idmnyu.github.io/p5-fundamentals/ai/teachable-machine/)
 - [Scott from IDM: Example Code](https://github.com/shfitz/code-for-dm-gy-6063/tree/main/Week12)
