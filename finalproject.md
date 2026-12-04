@@ -30,4 +30,11 @@ In either case, you should be providing the following 1) the assignment you are 
 
 #### Final Deliverable
 *Due (W) 12/16*<br />
-You will show/demo your work live in class for an informal crit session. You will get up in front of the classroom, show your work and talk about what you have made, talk about your progress over the last week, where you ran into issues, and describe what else you might want to do with the work in the future.
+You will show/demo your work live in class for an informal crit session. You will get up in front of the classroom, show your work and talk about what you have made. 
+
+You will also be asked to discuss the following: 
+- your progress over the last week
+- where you ran into issues
+- what else you might want to do with the work in the future
+
+On your website, create a section called "Final Thoughts." Document/write the discussion points above.
